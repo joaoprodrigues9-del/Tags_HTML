@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    color: gold;
+    font-size: 20px;
+    margin-left: 20px;
+}
+article{
+    width: 70%;
+}
+aside{
+    width: 30%;
+}
+ .meio{
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+ }
